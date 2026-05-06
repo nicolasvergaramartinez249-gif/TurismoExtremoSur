@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<!-- Ahora con 50% más código robado de mi página web-->
+
+<html>
+
+    <head>
+        <meta charset="UTF-8">
+        <title>Turismo Extremo Sur</title>
+        <link rel="stylesheet" href="main.css">
+    </head>
+
+    <body style="background-color: rgb(209, 234, 255);">
+        
+        <div style="position: sticky; top: 0; z-index: 1000;">
+            <div style="background-image: linear-gradient(to right, blue, cyan); border: 1px solid black;">
+                <div style="display: flex;">
+                    <div style="text-align: left; padding-left: 50px;">
+                        <h1 style="font-size: 35px; color: white; -webkit-text-stroke: 0.5px black;">Turismo Extremo Sur</h1>
+                    </div>
+                </div>
+            </div>
+                
+    <div class="nav">
+    <div class="panel_izq_sid dropdown">
+        Quienes somos?
+        <div class="dropdown-content">
+            Somos una empresa de turismo dedicada a Viajes hacia el Sur 
+        </div>
+    </div>
+
+    <div class="panel_princ_sid dropdown">
+        Nuestros Servicios
+        <div class="dropdown-content">
+            <li> Viajes</li>
+            <li>Comprar</li>
+        </div>
+    </div>
+
+    <div class="panel_der_sid dropdown">
+        Contáctanos
+        <div class="dropdown-content">
+            <li>turismoextremosur@gmail.com</li>
+             <li>+56984573926</li>
+        </div>
+    </div>
+</div>
+
+        <div style="display: flex; text-align: center; font-size: 17px; padding-top: 15px; ">
+            <div class="panel_izq">
+                <h3>Quienes somos?</h3>
+                <img src="silicate.gif" class="formateo_img" id="elgato">
+                <div style="margin-top: 10px;">
+                    <div id="elias" class="nombre">Elias Loayza</div>
+                    <div id="nicolas" class="nombre">Nicolas Vergara</div>
+                </div>
+            </div>
+            <div class="panel_princ">
+                <h3 id="principal">Nuestros Servicios</h3>
+                <div>
+
+                    <div id="botones_princ">
+                        <button id="boton_tarn">Caminata al Monte Tarn</button>
+                        <button id="boton_parrillar">Caminata a Parrillar</button>
+                        <button id="boton_mirador">Caminata a Mirador Zapador Austral</button>
+                    </div>
+
+                    <br>
+                    <div>
+                        <div id="nombre_princ">
+
+                        </div>
+                        <div id="precio_princ">
+
+                        </div>
+                        <div id="descripcion_princ">
+
+                        </div>
+                        <br>
+                        <div id="imagen_princ">
+
+                        </div>
+                        <br>
+                        <div id="mapa_princ">
+
+                        </div>
+                        <br>
+                    </div>
+                </div>
+            </div>
+            <div class="panel_der">
+                <h3>Contáctanos</h3>
+                <div>
+                    <form>
+                    <label>Nombre:
+                    </label><br>
+                    <input type="text" id="nombre" required><br>
+                    <label>Celular:
+                    </label><br>
+                    <input type="tel" id="celular" required title="Porfavor ingrese sin caracteres especiales (signo + y espacios) "><br>
+                    <label>Email:
+                    </label><br>
+                    <input type="email" id="email" required><br>
+                    <label>Pais:
+                    </label><br>
+                    <input type="text" id="pais" required><br>
+                    <label>Ciudad:
+                    </label><br>
+                    <input type="text" id="ciudad" required><br>
+                    <br>
+                    <label>Consulta:
+                    </label><br>
+                    <textarea style="resize: none;" required></textarea>
+                <br><br>
+                <button type="button" onclick="validarFormulario()">Enviar</button>
+                <button type="reset">Limpiar formulario</button>
+                </form>
+                </div>
+
+            </div>
+        </div>
+    <script src="main.js"></script>
+    </body>
+
+</html>

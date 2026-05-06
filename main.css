@@ -1,0 +1,118 @@
+.columnas{
+    display: flex;
+    width: 33.3%;
+    float: left;
+}
+
+.texto_nav{
+    font-size: 17px; 
+    color: black;
+}
+
+.nav {
+    background-image: linear-gradient(to right, rgb(0, 200, 255), white);
+    display: flex; 
+    text-align: center; 
+    font-size: 17px; 
+    padding-top: 5px; 
+    font-weight: bold;
+     border: 1px solid black;
+}
+
+.panel_izq_sid{
+    flex: 1 1;
+}
+
+.panel_izq_sid:hover{
+    color: blue;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.panel_princ_sid{
+    flex: 2 1;
+}
+
+.panel_princ_sid:hover{
+    color: blue;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+
+.panel_der_sid{
+    flex: 1 1;
+}
+
+.panel_der_sid:hover{
+    color: blue;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.panel_izq{
+    flex: 1 1;
+}
+
+.panel_princ{
+    flex: 2 1;
+}
+
+.panel_der{
+    flex: 1 1;
+}
+
+.formateo_img {
+  display: block;
+    border: 2px solid black;
+  border-radius: 10px;
+  justify-content: center;
+  margin: auto;
+    box-shadow: 1px 3px 10px rgb(164, 215, 255), 2px 3px rgba(255, 255, 255, 0.185) inset;
+}
+
+
+.nombre:hover{
+    color: blue;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+/* el texto q se despliega */
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: hsl(219, 94%, 94%);
+    min-width: 200px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    padding: 12px 16px;
+    z-index: 1;
+    top: 100%; 
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 14px;
+    font-weight: normal;
+    color: black;
+    border: 1px solid black;
+    border-radius: 4px;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+.dropdown:hover {
+    color: blue;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+body {
+    background-color: #f0f2f5; 
+ 
+}
